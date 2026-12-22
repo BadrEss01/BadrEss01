@@ -2,7 +2,7 @@
 
 ### Robotics · Computer Vision · Applied AI
 
-I’m studying for a Master’s in Artificial Intelligence at BTU Cottbus-Senftenberg, after completing my Bachelor’s in Robotics and Intelligent Mobile Systems at Jacobs University Bremen.
+I’m studying for a Master’s in Artificial Intelligence at BTU Cottbus-Senftenberg, after completing my Bachelor’s in Intelligent Mobile Systems at Jacobs University Bremen.
 
 I enjoy working on visual perception, mobile robotics, and practical machine learning—from preparing data and developing algorithms to building physical prototypes.
 
@@ -30,7 +30,7 @@ During my internship, I cleaned and prepared data for forecasting workflows, inc
 
 - **Programming:** Python, C/C++, MATLAB
 - **Computer vision and machine learning:** NumPy, OpenCV, PyTorch
-- **Robotics and development:** ROS 1, Git, Linux
+- **Robotics and development:** ROS 1; ROS 2 Jazzy (AI-assisted lab extension, build and message-transport smoke verified); Git, Linux
 - **Design and prototyping:** Fusion 360, 3D printing
 
 ## Coursework
