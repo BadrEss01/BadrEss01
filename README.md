@@ -14,7 +14,7 @@ Based in Cottbus, Germany, I’m looking for working-student and junior opportun
 
 | Project | Focus | Work and current status |
 | --- | --- | --- |
-| [Wind-blade inspection](https://github.com/BadrEss01/wind-blade-inspection) | Python, OpenCV, PyTorch, robot prototyping | Wall-climbing robot design case study with a separate visual inspection extension. Includes an OpenCV baseline, a trainable PyTorch segmentation pipeline, and tests. Verification currently uses synthetic data. |
+| [Wind-blade inspection](https://github.com/BadrEss01/wind-blade-inspection) | Python, OpenCV, PyTorch, robot prototyping | Wall-climbing robot design case study with a separate visual inspection extension. Includes an OpenCV baseline, a trainable PyTorch segmentation pipeline, and tests. Original segmentation checks use synthetic data. A [December 2026 AI-assisted industrial benchmark](https://github.com/BadrEss01/wind-blade-inspection/tree/main/benchmarks/kolektor) compares OpenCV and a learned anomaly detector on 399 held-out real industrial images; not turbine field validation. |
 | [Duckietown robotics](https://github.com/BadrEss01/Duckie_Town) | ROS 1, OpenCV, camera-based control | Miniature autonomous vehicle project with a ROS 1 catkin package, configurable steering, camera timeout handling, and tests. The updated code has not yet been revalidated on hardware. |
 
 I also worked on a team-based [underwater robotics project involving BlueROV and RAMI](projects/underwater-robotics/README.md), with a focus on perception and detection. The public material covers the project context and supporting simulation environment; my original detection implementation is not included.
